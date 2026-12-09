@@ -1,0 +1,14 @@
+User-agent: *
+Allow: /
+
+# AdMob / authorized sellers crawlers
+User-agent: Google-adstxt
+Allow: /
+
+User-agent: Mediapartners-Google
+Allow: /
+
+User-agent: Googlebot
+Allow: /
+
+Sitemap: https://utilitysoftlabs.com/
