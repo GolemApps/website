@@ -1,10 +1,11 @@
-#Updated 31.03.2026
+#Updated 09.12.2026
 #Appodeal
 appodeal.com, 263300, DIRECT
 #BidMachine
 bidmachine.io,1,DIRECT
 bidmachine.io,466,DIRECT
-# AdMob — нет строки DIRECT: инвентарь через Appodeal без собственного AdMob в медиации (в проекте нет adapters:admob).
+#AdMob
+google.com, pub-7643326346395302, DIRECT, f08c47fec0942fa0
 #Meta-Audience
 #Replace the Business_ID below with your Meta Business ID (then uncomment)
 #facebook.com,YOUR_META_BUSINESS_ID,RESELLER,c3e20eee3f780d68
