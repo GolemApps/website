@@ -1,11 +1,12 @@
 #Updated 09.12.2026
+#AdMob
+google.com, pub-7643326346395302, DIRECT, f08c47fec0942fa0
+google.com, pub-9700626971809082, DIRECT, f08c47fec0942fa0
 #Appodeal
 appodeal.com, 263300, DIRECT
 #BidMachine
 bidmachine.io,1,DIRECT
 bidmachine.io,466,DIRECT
-#AdMob
-google.com, pub-7643326346395302, DIRECT, f08c47fec0942fa0
 #Meta-Audience
 #Replace the Business_ID below with your Meta Business ID (then uncomment)
 #facebook.com,YOUR_META_BUSINESS_ID,RESELLER,c3e20eee3f780d68
