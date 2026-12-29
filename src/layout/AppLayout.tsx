@@ -3,12 +3,18 @@ import Header from "../components/Header/Header";
 import Footer from "../components/Footer/Footer";
 import "./AppLayout.css";
 import { lazy } from "react";
+import { sectionRoutes } from "../site-routes";
 const ProductTheme = lazy(() => import("./ProductTheme"));
 const ProductGuide = lazy(() => import("../components/ProductGuide"));
 
 export default function AppLayout() {
 	const location = useLocation();
 	const isHomePage = location.pathname === "/";
+	const isSection = sectionRoutes.includes(location.pathname.replace(/\/$/, ""));
+
+	if (isSection) return <div className="app-layout default-layout">
+		<Header /><main className="page-content"><Outlet /></main><Footer />
+	</div>;
 
 	return (
 		<div

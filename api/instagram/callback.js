@@ -4,6 +4,7 @@ const APP_REDIRECT_URL = "https://utilitysoftlabs.com/gridline/instagram-auth";
 const WEB_REDIRECT_URL = "https://utilitysoftlabs.com/instagram/callback";
 
 export default async function handler(request, response) {
+	response.setHeader("X-Robots-Tag", "noindex, nofollow");
 	const { code, error, error_description, state } = request.query;
 
 	if (error) {

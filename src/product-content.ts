@@ -26,8 +26,8 @@ export const productContent: Record<string, ProductContent> = {
     ], related: ["/qr-scanner", "/barcode"],
   },
   "/qr-scanner": {
-    summary: "Scan QR codes and barcodes with your Android camera or from a saved image. Create codes for information such as links, Wi-Fi or contact details and share them when needed.",
-    features: ["Read codes using the camera or an image from the gallery.", "Create QR codes for links, contacts and Wi-Fi details.", "Review decoded content before opening a link or using its data."],
+    summary: "Scan QR codes and barcodes with your Android camera or from a saved image. Create and share a personal QR business card or codes for links, contacts and Wi-Fi details.",
+    features: ["Read codes using the camera or an image from the gallery.", "Create QR codes and share a personal QR business card.", "Review decoded content and find previous scans in history."],
     steps: ["Open the scanner and select the gallery option.", "Choose the image containing the QR code.", "Review the decoded text or link before taking action."],
     faq: [
       { question: "Can I scan a QR code from a screenshot?", answer: "Yes. Select the screenshot from the gallery. The code should be clearly visible and sufficiently sharp." },

@@ -4,6 +4,7 @@ import Seo from "./components/Seo";
 import { Routes, Route, Navigate } from "react-router-dom";
 import { HelmetProvider } from "react-helmet-async";
 import Home from "./pages/Home/Home";
+const SiteSection = lazy(() => import("./pages/SiteSection"));
 import "./index.css";
 
 // Find Bluetooth Trackers
@@ -58,6 +59,11 @@ const BluetoothTrackerPage = lazy(() => import("./pages/BluetoothTracker/Bluetoo
 export default function App({ helmetContext }: { helmetContext?: object }) { return <HelmetProvider context={helmetContext}><Seo /><Suspense fallback={null}><Routes>
 						<Route element={<AppLayout />}>
 							<Route path="/" element={<Home />} />
+							<Route path="/apps" element={<SiteSection />} />
+							<Route path="/guides" element={<SiteSection />} />
+							<Route path="/guides/:slug" element={<SiteSection />} />
+							<Route path="/about" element={<SiteSection />} />
+							<Route path="/contact" element={<SiteSection />} />
 
 							{/* Find Bluetooth Trackers */}
 							<Route path="/scan-tracker" element={<BluetoothTrackerPage />} />

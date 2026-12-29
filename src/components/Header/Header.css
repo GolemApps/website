@@ -7,7 +7,7 @@
 .site-header-nav-button { position: relative; color: white; font-size: 18px; font-weight: 450; cursor: pointer; text-decoration: none; list-style: none; }
 .site-header-nav-button::-webkit-details-marker { display: none; }
 .site-header-details { position: relative; }
-.site-header-menu-paper { position: absolute; top: calc(100% + 14px); right: 0; width: 270px; padding: 8px; border: 1px solid #334c78; border-radius: 16px; background: #101d36; box-shadow: 0 20px 50px #0005; }
+.site-header-menu-paper { position: absolute; top: calc(100% + 14px); right: 0; width: min(270px, 85vw); max-height: 75vh; overflow-y: auto; padding: 8px; border: 1px solid #334c78; border-radius: 16px; background: #101d36; box-shadow: 0 20px 50px #0005; }
 .site-header-menu-paper a { display: block; color: white; padding: 9px 12px; border-radius: 8px; font-size: 15px; }
 .site-header-menu-paper a:hover, .site-header-menu-paper a[aria-current] { background: #254b86; }
 .site-header-google-button { display: inline-flex; align-items: center; gap: 12px; height: 50px; padding: 0 24px; border-radius: 12px; background: white; color: #1f1440; font-size: 17px; }

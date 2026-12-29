@@ -39,7 +39,7 @@ export default function QrScannerPage() {
 								mb: 1,
 								fontFamily: "Poppins, sans-serif",
 							}}
-						>{"QR Scanner & Barcode Reader"}</Typography>
+						>{"QR Business Card & Scanner"}</Typography>
 
 						<Typography
 							variant="h6"

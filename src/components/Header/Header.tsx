@@ -16,12 +16,18 @@ export default function Header() {
       </Link>
       <nav className="site-header-nav" aria-label="Main navigation">
         <Link to="/" className={`site-header-nav-button desktop-home ${pathname === "/" ? "active" : ""}`}>Home</Link>
+        <Link to="/apps" className="site-header-nav-button desktop-label">App catalog</Link>
+        <Link to="/guides" className="site-header-nav-button desktop-label">Guides</Link>
         <details ref={menu} className="site-header-details" onKeyDown={event => { if (event.key === "Escape") closeMenu(); }}>
           <summary className="site-header-nav-button" aria-label="Open apps navigation">
             <span className="desktop-label">Apps ▾</span><span className="mobile-label" aria-hidden="true">☰</span>
           </summary>
           <div className="site-header-menu-paper">
             <Link to="/" onClick={closeMenu}>Home</Link>
+            <Link to="/apps" onClick={closeMenu}>App catalog</Link>
+            <Link to="/guides" onClick={closeMenu}>Guides</Link>
+            <Link to="/about" onClick={closeMenu}>About</Link>
+            <Link to="/contact" onClick={closeMenu}>Contact</Link>
             {products.map(([path, name]) => <Link key={path} to={path} onClick={closeMenu} aria-current={pathname === path ? "page" : undefined}>{name}</Link>)}
             <a href="https://play.google.com/store/apps/dev?id=6447182245874050536" target="_blank" rel="noopener noreferrer" onClick={closeMenu}>Google Play</a>
           </div>

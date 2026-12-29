@@ -8,6 +8,10 @@ export default function Footer() {
   const hasApp = products.some(([path]) => path === appPath) || appPath === "/recover-deleted-messages";
   const home = pathname === "/";
   return <footer className={home ? "footer" : "footer footer-light"}>
+    <nav aria-label="Site sections" className="footer-section-links">
+      <Link to="/apps">App catalog</Link><Link to="/guides">Guides</Link>
+      <Link to="/about">About</Link><Link to="/contact">Contact</Link>
+    </nav>
     {home && <nav aria-label="Android apps" className="footer-app-links">
       {products.map(([path, name]) => <Link key={path} to={path}>{name}</Link>)}
     </nav>}

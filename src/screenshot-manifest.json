@@ -1,0 +1,110 @@
+{
+  "/barcode": [
+    {
+      "src": "/screenshots/barcode/1.webp",
+      "width": 333,
+      "height": 592
+    },
+    {
+      "src": "/screenshots/barcode/2.webp",
+      "width": 333,
+      "height": 592
+    }
+  ],
+  "/battery-health-and-alarm": [
+    {
+      "src": "/screenshots/battery-health-and-alarm/1.webp",
+      "width": 333,
+      "height": 592
+    },
+    {
+      "src": "/screenshots/battery-health-and-alarm/2.webp",
+      "width": 333,
+      "height": 592
+    }
+  ],
+  "/cards-wallet": [
+    {
+      "src": "/screenshots/cards-wallet/1.webp",
+      "width": 395,
+      "height": 592
+    },
+    {
+      "src": "/screenshots/cards-wallet/2.webp",
+      "width": 395,
+      "height": 592
+    }
+  ],
+  "/document-signature": [
+    {
+      "src": "/screenshots/document-signature/1.webp",
+      "width": 333,
+      "height": 592
+    },
+    {
+      "src": "/screenshots/document-signature/2.webp",
+      "width": 333,
+      "height": 592
+    }
+  ],
+  "/gps-map-camera": [
+    {
+      "src": "/screenshots/gps-map-camera/1.webp",
+      "width": 333,
+      "height": 592
+    },
+    {
+      "src": "/screenshots/gps-map-camera/2.webp",
+      "width": 333,
+      "height": 592
+    }
+  ],
+  "/notification-history": [
+    {
+      "src": "/screenshots/notification-history/1.webp",
+      "width": 333,
+      "height": 592
+    },
+    {
+      "src": "/screenshots/notification-history/2.webp",
+      "width": 333,
+      "height": 592
+    }
+  ],
+  "/qr-scanner": [
+    {
+      "src": "/screenshots/qr-scanner/1.webp",
+      "width": 333,
+      "height": 592
+    },
+    {
+      "src": "/screenshots/qr-scanner/2.webp",
+      "width": 333,
+      "height": 592
+    }
+  ],
+  "/scan-tracker": [
+    {
+      "src": "/screenshots/scan-tracker/1.webp",
+      "width": 333,
+      "height": 592
+    },
+    {
+      "src": "/screenshots/scan-tracker/2.webp",
+      "width": 333,
+      "height": 592
+    }
+  ],
+  "/screenshot-pro-capture-edit": [
+    {
+      "src": "/screenshots/screenshot-pro-capture-edit/1.webp",
+      "width": 333,
+      "height": 592
+    },
+    {
+      "src": "/screenshots/screenshot-pro-capture-edit/2.webp",
+      "width": 333,
+      "height": 592
+    }
+  ]
+}

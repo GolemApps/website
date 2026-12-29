@@ -137,3 +137,5 @@
 .footer-legal-links a { color: #237a50; }
 .footer-legal-links a:hover { text-decoration: underline; }
 .footer-bottom p { margin: 0.25rem 0 0; }
+.footer-section-links { display: flex; flex-wrap: wrap; justify-content: center; gap: .6rem 1.4rem; padding: 1.25rem; }
+.footer-section-links a { color: inherit; text-decoration: underline; }
