@@ -1,0 +1,38 @@
+{
+  "/battery-health-and-alarm": {
+    "title": "Battery Alarm & Status Widget — UtilitySoft Labs",
+    "description": "Monitor Android battery readings and set charge alerts for the levels you choose."
+  },
+  "/cards-wallet": {
+    "title": "Card Wallet – Mobile Wallet — UtilitySoft Labs",
+    "description": "Keep loyalty, gift and membership cards together on Android."
+  },
+  "/qr-scanner": {
+    "title": "QR Scanner & Barcode Reader — UtilitySoft Labs",
+    "description": "Scan QR codes and barcodes with your Android camera or from a saved image."
+  },
+  "/screenshot-pro-capture-edit": {
+    "title": "Screenshot Capture & Editor — UtilitySoft Labs",
+    "description": "Capture and edit screenshots on Android. The app offers several capture options, including web page capture, and tools for preparing images to share."
+  },
+  "/notification-history": {
+    "title": "Restore & See deleted messages — UtilitySoft Labs",
+    "description": "Review incoming notification previews in a timeline on Android."
+  },
+  "/gps-map-camera": {
+    "title": "GPS Map Camera: Photo Stamp — UtilitySoft Labs",
+    "description": "Take photos with a GPS location stamp on Android."
+  },
+  "/barcode": {
+    "title": "Barcode Scanner: QR Reader — UtilitySoft Labs",
+    "description": "Read product barcodes and QR codes on Android using the camera or a saved image."
+  },
+  "/document-signature": {
+    "title": "Signature Maker: PDF & Photos — UtilitySoft Labs",
+    "description": "Create a visual signature and place it on PDFs or photos from Android."
+  },
+  "/scan-tracker": {
+    "title": "Bluetooth Tracker Detector — UtilitySoft Labs",
+    "description": "Scan for nearby Bluetooth trackers on Android and inspect signal strength and detection history."
+  }
+}

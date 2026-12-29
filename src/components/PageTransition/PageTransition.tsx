@@ -8,7 +8,7 @@ interface PageTransitionProps {
 export default function PageTransition({ children }: PageTransitionProps) {
 	return (
 		<motion.div
-			initial={{ opacity: 0, y: 40 }}
+			initial={false}
 			animate={{ opacity: 1, y: 0 }}
 			exit={{ opacity: 0, y: -30 }}
 			transition={{

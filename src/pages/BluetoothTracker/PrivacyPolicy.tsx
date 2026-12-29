@@ -1,18 +1,11 @@
 import React from "react";
 import { Container } from "@mui/material";
-import { Helmet } from "react-helmet-async";
 
 const PrivacyPolicy: React.FC = () => {
 	return (
 		<>
-			<Helmet>
-				<title>Privacy Policy | Find Bluetooth Trackers</title>
-				<meta name="description" content="Privacy Policy for Find Bluetooth Trackers (com.utilitysoftlabs.scantracker) by UtilitySoft Labs." />
-			</Helmet>
 			<Container maxWidth="md" sx={{ py: 4 }}>
-				<p>
-					<strong>Privacy Policy</strong>
-				</p>
+				<h1>Bluetooth Tracker Detector Privacy Policy</h1>
 				<p>
 					This privacy policy is applicable to the Find Bluetooth Trackers app
 					(hereinafter referred to as "Application") for mobile devices, which

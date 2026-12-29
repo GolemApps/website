@@ -1,22 +1,15 @@
 import React from "react";
 import { Container } from "@mui/material";
-import { Helmet } from "react-helmet-async";
 
 const Terms: React.FC = () => {
 	return (
 		<>
-			<Helmet>
-				<title>Terms &amp; Conditions</title>
-				<meta name="description" content="Terms &amp; Conditions" />
-			</Helmet>
 
 			<Container maxWidth="md" sx={{ py: 4 }}>
 				<div>
+					<h1>Restore &amp; See deleted messages Terms of Use</h1>
 					<p>
-						<strong>Terms &amp; Conditions</strong>
-					</p>
-					<p>
-						These terms and conditions applies to the Notification History app
+						These terms and conditions applies to the Restore & See deleted messages app
 						(hereby referred to as "Application") for mobile devices that was
 						created by UtilitySoft Labs (hereby referred to as "Service
 						Provider") as an Ad Supported service.

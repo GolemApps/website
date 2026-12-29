@@ -1,199 +1,35 @@
-import React from "react";
-import {
-	AppBar,
-	Box,
-	Toolbar,
-	Typography,
-	Button,
-	IconButton,
-	Menu,
-	MenuItem,
-	useMediaQuery,
-	Drawer,
-	List,
-	ListItemButton,
-	ListItemText,
-} from "@mui/material";
-import MenuIcon from "@mui/icons-material/Menu";
-import ArrowDropDownIcon from "@mui/icons-material/ArrowDropDown";
 import { Link, useLocation } from "react-router-dom";
-import { useTheme } from "@mui/material/styles";
-import logo from "../../assets/utilitysoft_labs_icon.png";
+import { useRef } from "react";
+import { products } from "../../site-routes";
+import logo from "../../assets/utilitysoft_labs_icon-small.webp";
 import "./Header.css";
 
-const apps = [
-	{
-		name: "Battery Life Monitor",
-		path: "/battery-health-and-alarm",
-	},
-	{
-		name: "Cards – Mobile Wallet",
-		path: "/cards-wallet",
-	},
-	{
-		name: "QR Scanner from Image",
-		path: "/qr-scanner",
-	},
-	{
-		name: "Screenshot & Image Editor",
-		path: "/screenshot-pro-capture-edit",
-	},
-	{
-		name: "Notification History",
-		path: "/notification-history",
-	},
-	{
-		name: "GPS Map Camera",
-		path: "/gps-map-camera",
-	},
-	{
-		name: "QR & Barcode Scanner",
-		path: "/barcode",
-	},
-	{
-		name: "Sign Documents: PDF & Image",
-		path: "/document-signature",
-	},
-];
-
 export default function Header() {
-	const theme = useTheme();
-	const isMobile = useMediaQuery(theme.breakpoints.down("md"));
-	const location = useLocation();
-
-	const [anchorEl, setAnchorEl] = React.useState<null | HTMLElement>(null);
-	const [drawerOpen, setDrawerOpen] = React.useState(false);
-
-	const isHomeActive = location.pathname === "/";
-	const isAppsActive = apps.some((app) => location.pathname === app.path);
-
-	const handleMenuOpen = (event: React.MouseEvent<HTMLElement>) => {
-		setAnchorEl(event.currentTarget);
-	};
-
-	const handleMenuClose = () => {
-		setAnchorEl(null);
-	};
-
-	return (
-		<AppBar position="relative" elevation={0} className="site-header">
-			<Toolbar className="site-header-toolbar">
-				<Box component={Link} to="/" className="site-header-logo">
-					<Box
-						component="img"
-						src={logo}
-						alt="UtilitySoft Labs"
-						className="site-header-logo-image"
-					/>
-
-					<Typography component="span" className="site-header-logo-text">
-						UtilitySoft Labs
-					</Typography>
-				</Box>
-
-				{!isMobile ? (
-					<Box className="site-header-nav">
-						<Button
-							component={Link}
-							to="/"
-							className={`site-header-nav-button ${
-								isHomeActive ? "active" : ""
-							}`}
-							disableRipple
-						>
-							Home
-						</Button>
-
-						<Button
-							className={`site-header-nav-button ${isAppsActive ? "active" : ""}`}
-							onClick={handleMenuOpen}
-							endIcon={<ArrowDropDownIcon />}
-							disableRipple
-						>
-							Apps
-						</Button>
-
-						<Menu
-							anchorEl={anchorEl}
-							open={Boolean(anchorEl)}
-							onClose={handleMenuClose}
-							PaperProps={{
-								className: "site-header-menu-paper",
-							}}
-						>
-							{apps.map((app) => (
-								<MenuItem
-									key={app.path}
-									component={Link}
-									to={app.path}
-									onClick={handleMenuClose}
-									className="site-header-menu-item"
-								>
-									{app.name}
-								</MenuItem>
-							))}
-						</Menu>
-
-						<Button
-							href="https://play.google.com/store/apps/dev?id=8818860993188601793"
-							target="_blank"
-							className="site-header-google-button"
-							disableRipple
-						>
-							<img
-								src="/icon-google-play.png"
-								alt=""
-								className="site-header-google-icon"
-							/>
-							Google Play
-						</Button>
-					</Box>
-				) : (
-					<IconButton
-						onClick={() => setDrawerOpen(true)}
-						className="site-header-mobile-button"
-					>
-						<MenuIcon />
-					</IconButton>
-				)}
-			</Toolbar>
-
-			<Drawer
-				anchor="right"
-				open={drawerOpen}
-				onClose={() => setDrawerOpen(false)}
-				PaperProps={{
-					className: "site-header-drawer-paper",
-				}}
-			>
-				<List>
-					<ListItemButton
-						component={Link}
-						to="/"
-						onClick={() => setDrawerOpen(false)}
-					>
-						<ListItemText primary="Home" />
-					</ListItemButton>
-
-					{apps.map((app) => (
-						<ListItemButton
-							key={app.path}
-							component={Link}
-							to={app.path}
-							onClick={() => setDrawerOpen(false)}
-						>
-							<ListItemText primary={app.name} />
-						</ListItemButton>
-					))}
-
-					<ListItemButton
-						href="https://play.google.com/store/apps/dev?id=8818860993188601793"
-						target="_blank"
-					>
-						<ListItemText primary="Google Play" />
-					</ListItemButton>
-				</List>
-			</Drawer>
-		</AppBar>
-	);
+  const { pathname } = useLocation();
+  const menu = useRef<HTMLDetailsElement>(null);
+  const closeMenu = () => { if (menu.current) menu.current.open = false; };
+  return <header className="site-header">
+    <div className="site-header-toolbar">
+      <Link to="/" className="site-header-logo" onClick={closeMenu}>
+        <img src={logo} alt="" width="40" height="40" className="site-header-logo-image" />
+        <span className="site-header-logo-text">UtilitySoft Labs</span>
+      </Link>
+      <nav className="site-header-nav" aria-label="Main navigation">
+        <Link to="/" className={`site-header-nav-button desktop-home ${pathname === "/" ? "active" : ""}`}>Home</Link>
+        <details ref={menu} className="site-header-details" onKeyDown={event => { if (event.key === "Escape") closeMenu(); }}>
+          <summary className="site-header-nav-button" aria-label="Open apps navigation">
+            <span className="desktop-label">Apps ▾</span><span className="mobile-label" aria-hidden="true">☰</span>
+          </summary>
+          <div className="site-header-menu-paper">
+            <Link to="/" onClick={closeMenu}>Home</Link>
+            {products.map(([path, name]) => <Link key={path} to={path} onClick={closeMenu} aria-current={pathname === path ? "page" : undefined}>{name}</Link>)}
+            <a href="https://play.google.com/store/apps/dev?id=6447182245874050536" target="_blank" rel="noopener noreferrer" onClick={closeMenu}>Google Play</a>
+          </div>
+        </details>
+        <a className="site-header-google-button desktop-label" href="https://play.google.com/store/apps/dev?id=6447182245874050536" target="_blank" rel="noopener noreferrer">
+          <img src="/icon-google-play.png" alt="" width="22" height="22" /> Google Play
+        </a>
+      </nav>
+    </div>
+  </header>;
 }

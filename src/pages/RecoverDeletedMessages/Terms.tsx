@@ -1,20 +1,13 @@
 import React from "react";
 import { Container } from "@mui/material";
-import { Helmet } from "react-helmet-async";
 
 const Terms: React.FC = () => {
 	return (
 		<>
-			<Helmet>
-				<title>Terms &amp; Conditions</title>
-				<meta name="description" content="Terms &amp; Conditions" />
-			</Helmet>
 
 			<Container maxWidth="md" sx={{ py: 4 }}>
 				<div>
-					<p>
-						<strong>Terms &amp; Conditions</strong>
-					</p>
+					<h1>Recover Deleted Messages Terms of Use</h1>
 					<p>
 						These terms and conditions applies to the Recover Deleted Messages
 						app (hereby referred to as "Application") for mobile devices that

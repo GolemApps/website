@@ -1,20 +1,13 @@
 import React from "react";
 import { Container } from "@mui/material";
-import { Helmet } from "react-helmet-async";
 
 const Terms: React.FC = () => {
 	return (
 		<>
-			<Helmet>
-				<title>Terms &amp; Conditions | Find Bluetooth Trackers</title>
-				<meta name="description" content="Terms &amp; Conditions for Find Bluetooth Trackers (com.utilitysoftlabs.scantracker) by UtilitySoft Labs." />
-			</Helmet>
 
 			<Container maxWidth="md" sx={{ py: 4 }}>
 				<div>
-					<p>
-						<strong>Terms &amp; Conditions</strong>
-					</p>
+					<h1>Bluetooth Tracker Detector Terms of Use</h1>
 					<p>
 						These terms and conditions applies to the Find Bluetooth Trackers
 						app (hereby referred to as "Application") for mobile devices that

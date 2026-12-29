@@ -11,16 +11,16 @@ const Home: React.FC = () => {
 	return (
 		<>
 			<Helmet>
-				<title>UtilitySoft Labs</title>
-				<meta name="description" content="UtilitySoft Labs" />
+				<title>UtilitySoft Labs — Android Utility Apps</title>
+				<meta name="description" content="Explore UtilitySoft Labs Android apps for QR scanning, battery monitoring, GPS photos, document signing and everyday tasks." />
 			</Helmet>
-			<div className="home-hero-shell">
-				<Header />
-				<HeroSection />
-			</div>
-			<AboutSection />
-			<ValuesSection />
-			<ContactSection />
+			<Header />
+			<main>
+				<div className="home-hero-shell"><HeroSection /></div>
+				<AboutSection />
+				<ValuesSection />
+				<ContactSection />
+			</main>
 
 			<Footer />
 		</>

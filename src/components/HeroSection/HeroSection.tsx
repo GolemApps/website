@@ -1,7 +1,7 @@
 import React from "react";
 import "./HeroSection.css";
 
-const HERO_PHONE_IMAGE = "/images/home/hero-phone.png";
+const HERO_PHONE_IMAGE = "/images/home/hero-phone-800.webp";
 
 const HeroSection: React.FC = () => {
 	const scrollToSection = (sectionId: string) => {
@@ -84,6 +84,12 @@ const HeroSection: React.FC = () => {
 					<img
 						className="hero-phone-image"
 						src={HERO_PHONE_IMAGE}
+						srcSet="/images/home/hero-phone-480.webp 480w, /images/home/hero-phone-800.webp 800w"
+						sizes="(max-width: 760px) 290px, (max-width: 1180px) 300px, 500px"
+						width={800}
+						height={693}
+						loading="eager"
+						decoding="async"
 						alt="UtilitySoft Labs app dashboard"
 						draggable={false}
 					/>

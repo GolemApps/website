@@ -1,93 +1,40 @@
 {
-	"rewrites": [
-		{
-			"source": "/instagram/callback",
-			"destination": "/api/instagram/callback"
-		},
-		{ "source": "/scan-tracker/privacy-policy", "destination": "/" },
-		{ "source": "/scan-tracker/terms", "destination": "/" },
-		{ "source": "/bluetooth-tracker-scan-airtag/privacy-policy", "destination": "/" },
-		{ "source": "/bluetooth-tracker-scan-airtag/terms", "destination": "/" },
-		{ "source": "/recover-deleted-messages", "destination": "/" },
-		{
-			"source": "/recover-deleted-messages/privacy-policy",
-			"destination": "/"
-		},
-		{ "source": "/recover-deleted-messages/terms", "destination": "/" },
-		{ "source": "/notification-history", "destination": "/" },
-		{
-			"source": "/notification-history/privacy-policy",
-			"destination": "/"
-		},
-		{ "source": "/notification-history/terms", "destination": "/" },
-		{ "source": "/gps-map-camera", "destination": "/" },
-		{
-			"source": "/gps-map-camera/privacy-policy",
-			"destination": "/"
-		},
-		{ "source": "/gps-map-camera/terms", "destination": "/" },
-		{
-			"source": "/battery-health-and-alarm",
-			"destination": "/"
-		},
-		{
-			"source": "/battery-health-and-alarm/privacy-policy",
-			"destination": "/"
-		},
-		{ "source": "/battery-health-and-alarm/terms", "destination": "/" },
-
-		{ "source": "/screenshot-pro-capture-edit", "destination": "/" },
-		{
-			"source": "/screenshot-pro-capture-edit/privacy-policy",
-			"destination": "/"
-		},
-		{ "source": "/screenshot-pro-capture-edit/terms", "destination": "/" },
-		{ "source": "/(.*)", "destination": "/" },
-
-		{ "source": "/cards-wallet", "destination": "/" },
-		{
-			"source": "/cards-wallet/privacy-policy",
-			"destination": "/"
-		},
-		{ "source": "/cards-wallet/terms", "destination": "/" },
-
-		{
-			"source": "/qr-scanner",
-			"destination": "/"
-		},
-		{
-			"source": "/qr-scanner/privacy-policy",
-			"destination": "/"
-		},
-		{
-			"source": "/qr-scanner/terms",
-			"destination": "/"
-		},
-
-		{
-			"source": "/barcode",
-			"destination": "/"
-		},
-		{
-			"source": "/barcode/privacy-policy",
-			"destination": "/"
-		},
-		{
-			"source": "/barcode/terms",
-			"destination": "/"
-		},
-
-		{
-			"source": "/document-signature",
-			"destination": "/"
-		},
-		{
-			"source": "/document-signature/privacy-policy",
-			"destination": "/"
-		},
-		{
-			"source": "/document-signature/terms",
-			"destination": "/"
-		}
-	]
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "cleanUrls": true,
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.utilitysoftlabs.com"
+        }
+      ],
+      "destination": "https://utilitysoftlabs.com/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/recover-deleted-messages",
+      "destination": "/notification-history",
+      "permanent": true
+    },
+    {
+      "source": "/bluetooth-tracker-scan-airtag/privacy-policy",
+      "destination": "/scan-tracker/privacy-policy",
+      "permanent": true
+    },
+    {
+      "source": "/bluetooth-tracker-scan-airtag/terms",
+      "destination": "/scan-tracker/terms",
+      "permanent": true
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/instagram/callback",
+      "destination": "/api/instagram/callback"
+    }
+  ],
+  "trailingSlash": false
 }

@@ -1,21 +1,14 @@
 import React from "react";
 import { Container } from "@mui/material";
-import { Helmet } from "react-helmet-async";
 
 const PrivacyPolicy: React.FC = () => {
 	return (
 		<>
-			<Helmet>
-				<title>Privacy Policy</title>
-				<meta name="description" content="Privacy Policy" />
-			</Helmet>
 
 			<Container maxWidth="md" sx={{ py: 4 }}>
+				<h1>Restore &amp; See deleted messages Privacy Policy</h1>
 				<p>
-					<strong>Privacy Policy</strong>
-				</p>
-				<p>
-					This privacy policy is applicable to the Notification History app
+					This privacy policy is applicable to the Restore & See deleted messages app
 					(hereinafter referred to as "Application") for mobile devices, which
 					was developed by UtilitySoft Labs (hereinafter referred to as "Service
 					Provider") as a an Ad Supported service. This service is provided "AS

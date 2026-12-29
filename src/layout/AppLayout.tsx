@@ -1,6 +1,10 @@
 import { Outlet, useLocation } from "react-router-dom";
 import Header from "../components/Header/Header";
+import Footer from "../components/Footer/Footer";
 import "./AppLayout.css";
+import { lazy } from "react";
+const ProductTheme = lazy(() => import("./ProductTheme"));
+const ProductGuide = lazy(() => import("../components/ProductGuide"));
 
 export default function AppLayout() {
 	const location = useLocation();
@@ -17,9 +21,11 @@ export default function AppLayout() {
 			) : (
 				<>
 					<Header />
-					<main className="page-content">
+					<ProductTheme><main className="page-content">
 						<Outlet />
-					</main>
+						<ProductGuide pathname={location.pathname} />
+					</main></ProductTheme>
+					<Footer />
 				</>
 			)}
 		</div>

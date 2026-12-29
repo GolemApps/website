@@ -116,3 +116,24 @@
 		justify-content: center;
 	}
 }
+.footer-app-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem 1.25rem;
+  padding: 1.5rem;
+}
+.footer-app-links a {
+  color: inherit;
+  text-decoration: underline;
+}
+.footer-light {
+  background: transparent;
+  color: #475569;
+  font-family: "Poppins", sans-serif;
+  padding: 1.5rem 1rem 2rem;
+}
+.footer-light .footer-bottom { border-top: 0; }
+.footer-legal-links a { color: #237a50; }
+.footer-legal-links a:hover { text-decoration: underline; }
+.footer-bottom p { margin: 0.25rem 0 0; }

@@ -32,7 +32,7 @@ export default function WamrPage() {
 					}}
 				>
 					<motion.div
-						initial={{ opacity: 0, y: 40 }}
+						initial={false}
 						animate={{ opacity: 1, y: 0 }}
 						transition={{ duration: 0.8 }}
 					>
@@ -93,7 +93,7 @@ export default function WamrPage() {
 							<Button
 								variant="outlined"
 								color="success"
-								href="https://play.google.com/store/apps/dev?id=8818860993188601793"
+								href="https://play.google.com/store/apps/dev?id=6447182245874050536"
 								target="_blank"
 							>
 								See all apps from UtilitySoft Labs
@@ -139,7 +139,7 @@ export default function WamrPage() {
 
 			{/* OVERVIEW */}
 			<Container maxWidth="md" className={styles.section}>
-				<Typography variant="h4" className={styles.sectionTitle}>
+				<Typography variant="h4" component="h2" className={styles.sectionTitle}>
 					Overview
 				</Typography>
 				<Typography className={styles.sectionText}>
@@ -156,7 +156,7 @@ export default function WamrPage() {
 
 			{/* FEATURES */}
 			<Container maxWidth="lg" className={styles.section}>
-				<Typography variant="h4" className={styles.sectionTitle}>
+				<Typography variant="h4" component="h2" className={styles.sectionTitle}>
 					Key Features
 				</Typography>
 
@@ -193,7 +193,7 @@ export default function WamrPage() {
 								whileHover={{ scale: 1.03 }}
 								transition={{ type: "spring", stiffness: 300 }}
 							>
-								<Typography variant="h6" className={styles.featureTitle}>
+								<Typography variant="h6" component="h3" className={styles.featureTitle}>
 									{f.title}
 								</Typography>
 								<Typography className={styles.featureDesc}>{f.desc}</Typography>
@@ -205,7 +205,7 @@ export default function WamrPage() {
 
 			{/* WHY IT MATTERS */}
 			<Container maxWidth="md" className={styles.section}>
-				<Typography variant="h4" className={styles.sectionTitle}>
+				<Typography variant="h4" component="h2" className={styles.sectionTitle}>
 					Why It Matters
 				</Typography>
 				<Typography className={styles.sectionText}>
@@ -221,7 +221,7 @@ export default function WamrPage() {
 
 			{/* FAQ */}
 			<Container maxWidth="md" className={styles.section}>
-				<Typography variant="h4" className={styles.sectionTitle}>
+				<Typography variant="h4" component="h2" className={styles.sectionTitle}>
 					FAQ
 				</Typography>
 				<ul className={styles.faqList}>
@@ -261,38 +261,15 @@ export default function WamrPage() {
 				<Button
 					variant="outlined"
 					color="success"
-					href="https://play.google.com/store/apps/dev?id=8818860993188601793"
+					href="https://play.google.com/store/apps/dev?id=6447182245874050536"
 					target="_blank"
 				>
 					See all apps from UtilitySoft Labs
 				</Button>
 			</Container>
 
-			{/* FOOTER */}
-			<Container maxWidth="md" className={styles.footerLinks}>
-				<Typography variant="body2" align="center">
-					<a
-						href="/recover-deleted-messages/terms"
-						target="_blank"
-						rel="noopener noreferrer"
-						className={styles.legalLink}
-					>
-						Terms of Use
-					</a>
-					{" • "}
-					<a
-						href="/recover-deleted-messages/privacy-policy"
-						target="_blank"
-						rel="noopener noreferrer"
-						className={styles.legalLink}
-					>
-						Privacy Policy
-					</a>
-				</Typography>
-				<Typography variant="body2" align="center">
-					© {new Date().getFullYear()} UtilitySoft Labs — All rights reserved.
-				</Typography>
-			</Container>
+
+
 		</>
 	);
 }

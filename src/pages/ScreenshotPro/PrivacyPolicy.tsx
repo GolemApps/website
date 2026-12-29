@@ -1,19 +1,12 @@
 import React from "react";
 import { Container } from "@mui/material";
-import { Helmet } from "react-helmet-async";
 
 const PrivacyPolicy: React.FC = () => {
 	return (
 		<>
-			<Helmet>
-				<title>Privacy Policy</title>
-				<meta name="description" content="Privacy Policy" />
-			</Helmet>
 
 			<Container maxWidth="md" sx={{ py: 4 }}>
-				<p>
-					<strong>Privacy Policy</strong>
-				</p>
+				<h1>Screenshot Capture &amp; Editor Privacy Policy</h1>
 				<p>
 					This privacy policy is applicable to the Screenshot Pro: Capture &
 					Edit app (hereinafter referred to as "Application") for mobile
