@@ -4,6 +4,17 @@
   "cleanUrls": true,
   "redirects": [
     {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.utilitysoftlabs.com"
+        }
+      ],
+      "destination": "https://utilitysoftlabs.com/",
+      "permanent": true
+    },
+    {
       "source": "/:path*",
       "has": [
         {
