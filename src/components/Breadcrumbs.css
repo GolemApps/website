@@ -1,0 +1,4 @@
+.breadcrumbs { background: #f8fafc; color: #334155; padding: .6rem max(1.25rem, calc((100% - 1050px) / 2)); font-size: .875rem; }
+.breadcrumbs ol { display: flex; flex-wrap: wrap; align-items: center; gap: .3rem .6rem; margin: 0; padding: 0; list-style: none; }
+.breadcrumbs li + li::before { content: "/"; margin-right: .6rem; color: #64748b; }
+.breadcrumbs a { color: #1755a6; text-decoration: underline; }

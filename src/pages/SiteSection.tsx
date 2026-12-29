@@ -42,7 +42,6 @@ export default function SiteSection() {
   const [path, name, id] = product;
   const guide = productContent[path], info = details[path], instructions = guideContent[path];
   return <article className="site-section">
-    <p><Link to="/guides">All guides</Link> / {name}</p>
     <h1>{guideTitles[path]}</h1>
     <p>{instructions.intro}</p>
     <h2>Before you start</h2><p>{info.requirements}</p>

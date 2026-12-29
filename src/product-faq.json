@@ -1,0 +1,92 @@
+{
+  "/battery-health-and-alarm": [
+    {
+      "question": "Does the alarm stop charging?",
+      "answer": "The alarm alerts you when a threshold is reached. Charging remains controlled by your device and charger."
+    },
+    {
+      "question": "Why might an alert be delayed?",
+      "answer": "Android battery restrictions, notification settings and background service permissions can affect alerts. Check these settings if warnings do not appear."
+    }
+  ],
+  "/cards-wallet": [
+    {
+      "question": "Is this a payment wallet?",
+      "answer": "The app is designed to organize cards and their codes. Whether a digital card is accepted depends on the issuer and retailer."
+    },
+    {
+      "question": "What if a store cannot scan the code?",
+      "answer": "Increase screen brightness and check that the full barcode is visible. If the reader still cannot scan it, ask whether the card number can be entered manually."
+    }
+  ],
+  "/qr-scanner": [
+    {
+      "question": "Can I scan a QR code from a screenshot?",
+      "answer": "Yes. Select the screenshot from the gallery. The code should be clearly visible and sufficiently sharp."
+    },
+    {
+      "question": "Can I create a code without printing it?",
+      "answer": "Create a code in the app and share it digitally. A recipient can scan it from another screen or an image if their scanner supports that option."
+    }
+  ],
+  "/screenshot-pro-capture-edit": [
+    {
+      "question": "Can I capture a whole web page?",
+      "answer": "The app includes a web page capture option. Enter the page URL and choose the capture area. Some sites may restrict access or require sign-in."
+    },
+    {
+      "question": "Why does a screenshot appear blank?",
+      "answer": "Android apps can protect sensitive screens against capture. Those screens may remain blank in a screenshot."
+    }
+  ],
+  "/notification-history": [
+    {
+      "question": "Can it recover messages received before installation?",
+      "answer": "No. Notification access only provides notifications received after access is enabled. Earlier chat history and content absent from notifications cannot be recovered this way."
+    },
+    {
+      "question": "Why is a message missing?",
+      "answer": "The app may not have received a notification for it. Check notification permissions and whether the chat app hid previews or muted that conversation."
+    }
+  ],
+  "/gps-map-camera": [
+    {
+      "question": "Why might the location be inaccurate?",
+      "answer": "Accuracy depends on Android location settings, satellite visibility and nearby buildings. Wait for a location fix and check the stamp before relying on it."
+    },
+    {
+      "question": "What should I check before sharing a stamped photo?",
+      "answer": "A stamp can reveal your location and time. Review the image and share it only with people who should see those details."
+    }
+  ],
+  "/barcode": [
+    {
+      "question": "Can I scan a product label with the camera?",
+      "answer": "Yes. Point the camera at the label in good light and hold it steady until the code is recognized."
+    },
+    {
+      "question": "Can I make my own code?",
+      "answer": "The app includes code generation and image sharing. Review the data you enter before sharing the generated code."
+    }
+  ],
+  "/document-signature": [
+    {
+      "question": "Can I sign a scanned form?",
+      "answer": "Open the scan as an image or PDF and place the signature where the form requires it."
+    },
+    {
+      "question": "Does a visual signature certify the document?",
+      "answer": "A placed signature is a visual mark. If a recipient requires a certificate-based digital signature, check their requirements before submitting the file."
+    }
+  ],
+  "/scan-tracker": [
+    {
+      "question": "Can it locate a tracker over the internet?",
+      "answer": "No. Detection relies on nearby Bluetooth broadcasts. The app does not connect to a manufacturer's remote finding network or identify a tracker owner."
+    },
+    {
+      "question": "Does signal strength show an exact distance?",
+      "answer": "No. Walls, interference and device orientation affect signal strength. Treat it as an approximate indication while moving nearby."
+    }
+  ]
+}

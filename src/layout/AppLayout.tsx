@@ -4,6 +4,7 @@ import Footer from "../components/Footer/Footer";
 import "./AppLayout.css";
 import { lazy } from "react";
 import { sectionRoutes } from "../site-routes";
+import Breadcrumbs from "../components/Breadcrumbs";
 const ProductTheme = lazy(() => import("./ProductTheme"));
 const ProductGuide = lazy(() => import("../components/ProductGuide"));
 
@@ -13,7 +14,7 @@ export default function AppLayout() {
 	const isSection = sectionRoutes.includes(location.pathname.replace(/\/$/, ""));
 
 	if (isSection) return <div className="app-layout default-layout">
-		<Header /><main className="page-content"><Outlet /></main><Footer />
+		<Header /><Breadcrumbs /><main className="page-content"><Outlet /></main><Footer />
 	</div>;
 
 	return (
@@ -27,6 +28,7 @@ export default function AppLayout() {
 			) : (
 				<>
 					<Header />
+					<Breadcrumbs />
 					<ProductTheme><main className="page-content">
 						<Outlet />
 						<ProductGuide pathname={location.pathname} />

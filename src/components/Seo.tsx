@@ -3,6 +3,7 @@ import { useLocation } from "react-router-dom";
 import { products, publicRoutes } from "../site-routes";
 import productSeo from "../product-seo.json";
 import { sectionMetadata } from "../section-metadata";
+import { structuredData } from "../structured-data";
 
 const origin = "https://utilitysoftlabs.com";
 const homeDescription = "Explore UtilitySoft Labs Android apps for QR scanning, battery monitoring, GPS photos, document signing and everyday tasks.";
@@ -21,18 +22,6 @@ export default function Seo() {
   const legalTitle = `${legalName} ${legalType} — UtilitySoft Labs`;
   const title = section ? section.title + " — UtilitySoft Labs" : product ? metadata[route]?.title ?? product[1] + " — UtilitySoft Labs" : route === "/" ? "UtilitySoft Labs — Android Utility Apps" : legalTitle;
   const description = section ? section.description : product ? metadata[route]?.description ?? `${product[1]} for Android by UtilitySoft Labs.` : route === "/" ? homeDescription : `Read the ${legalType} for ${legalName}, an Android app by UtilitySoft Labs.`;
-  const organization = { "@type": "Organization", "@id": origin + "/#organization", name: "UtilitySoft Labs", url: origin + "/" };
-  const graph: object[] = [organization];
-  if (route === "/") graph.push({ "@type": "WebSite", url, name: "UtilitySoft Labs", publisher: { "@id": organization["@id"] } });
-  if (section) graph.push({ "@type": "WebPage", url, name: title, description, publisher: { "@id": organization["@id"] } });
-  if (product) {
-    graph.push({ "@type": "SoftwareApplication", name: product[1], operatingSystem: "Android", applicationCategory: "UtilitiesApplication", url,
-      installUrl: "https://play.google.com/store/apps/details?id=" + product[2], author: { "@id": organization["@id"] } });
-    graph.push({ "@type": "BreadcrumbList", itemListElement: [
-      { "@type": "ListItem", position: 1, name: "Home", item: origin + "/" },
-      { "@type": "ListItem", position: 2, name: product[1], item: url },
-    ] });
-  }
   return <Helmet>
     {route !== "/" && <title>{title}</title>}
     {route !== "/" && <meta name="description" content={description} />}
@@ -48,6 +37,6 @@ export default function Seo() {
     <meta name="twitter:title" content={title} />
     <meta name="twitter:description" content={description} />
     <meta name="twitter:image" content={origin + "/og-utilitysoft.png"} />
-    <script type="application/ld+json">{JSON.stringify({ "@context": "https://schema.org", "@graph": graph }).replace(/</g, "\\u003c")}</script>
+    <script type="application/ld+json">{JSON.stringify(structuredData(route, title, description)).replace(/</g, "\\u003c")}</script>
   </Helmet>;
 }
